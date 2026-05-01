@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the full ORA watch collection — luxury timepieces for men, women, sport, and everyday elegance.">
+    <title>Collection — ORA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">ORA</div>
+        <div class="loading-bar"><span></span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ORA</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="collection.html" class="active">Collection</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                <a href="#" class="nav-cart" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" style="display:none">0</span>
+                </a>
+            </div>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount">$0</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <p class="section-label">Our Timepieces</p>
+            <h1 class="section-title">The Collection</h1>
+            <p class="section-subtitle">Discover the full range of ORA luxury watches — each a testament to artistry and
+                precision.</p>
+        </div>
+    </div>
+
+    <!-- Filter & Products -->
+    <section class="section" style="padding-top:0">
+        <div class="container">
+
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="men">Men</button>
+                <button class="filter-btn" data-filter="women">Women</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+                <button class="filter-btn" data-filter="sport">Sport</button>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card reveal" data-category="men" data-product="ora-classic-gold"
+                    data-name="ORA Classic Gold" data-price="2490"
+                    data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80"
+                            alt="ORA Classic Gold">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-classic-gold" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Men</span>
+                        <h3 class="product-card-name">ORA Classic Gold</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$2,490</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" data-category="men" data-product="ora-silver-chrono"
+                    data-name="ORA Silver Chrono" data-price="3150"
+                    data-image="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80"
+                            alt="ORA Silver Chrono">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-silver-chrono" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Men</span>
+                        <h3 class="product-card-name">ORA Silver Chrono</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$3,150</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" data-category="women" data-product="ora-rose-elegance"
+                    data-name="ORA Rose Elegance" data-price="2850"
+                    data-image="https://images.unsplash.com/photo-1548169874-53e85f753f1e?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1548169874-53e85f753f1e?w=600&q=80"
+                            alt="ORA Rose Elegance">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-rose-elegance" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Women</span>
+                        <h3 class="product-card-name">ORA Rose Elegance</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$2,850</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" data-category="sport" data-product="ora-sport-titan"
+                    data-name="ORA Sport Titan" data-price="1990"
+                    data-image="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80"
+                            alt="ORA Sport Titan">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-sport-titan" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Sport</span>
+                        <h3 class="product-card-name">ORA Sport Titan</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$1,990</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal" data-category="luxury" data-product="ora-midnight-onyx"
+                    data-name="ORA Midnight Onyx" data-price="5200"
+                    data-image="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80"
+                            alt="ORA Midnight Onyx">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-midnight-onyx" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Luxury</span>
+                        <h3 class="product-card-name">ORA Midnight Onyx</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$5,200</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal" data-category="women" data-product="ora-pearl-divine"
+                    data-name="ORA Pearl Divine" data-price="3400"
+                    data-image="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=600&q=80"
+                            alt="ORA Pearl Divine">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-pearl-divine" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Women</span>
+                        <h3 class="product-card-name">ORA Pearl Divine</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$3,400</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card reveal" data-category="sport" data-product="ora-aero-carbon"
+                    data-name="ORA Aero Carbon" data-price="2200"
+                    data-image="https://images.unsplash.com/photo-1557531365-e8b22d93dbd0?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1557531365-e8b22d93dbd0?w=600&q=80"
+                            alt="ORA Aero Carbon">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-aero-carbon" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Sport</span>
+                        <h3 class="product-card-name">ORA Aero Carbon</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$2,200</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card reveal" data-category="luxury" data-product="ora-imperial-platinum"
+                    data-name="ORA Imperial Platinum" data-price="7800"
+                    data-image="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1533139502658-0198f920d8e8?w=600&q=80"
+                            alt="ORA Imperial Platinum">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-imperial-platinum" class="btn btn-outline btn-sm">View
+                                Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Luxury</span>
+                        <h3 class="product-card-name">ORA Imperial Platinum</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$7,800</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card reveal" data-category="men" data-product="ora-voyager-blue"
+                    data-name="ORA Voyager Blue" data-price="2700"
+                    data-image="https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=600&q=80"
+                            alt="ORA Voyager Blue">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-voyager-blue" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Men</span>
+                        <h3 class="product-card-name">ORA Voyager Blue</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$2,700</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card reveal" data-category="women" data-product="ora-luna-moonstone"
+                    data-name="ORA Luna Moonstone" data-price="3100"
+                    data-image="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80"
+                            alt="ORA Luna Moonstone">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-luna-moonstone" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Women</span>
+                        <h3 class="product-card-name">ORA Luna Moonstone</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$3,100</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card reveal" data-category="luxury" data-product="ora-sovereign-gold"
+                    data-name="ORA Sovereign Gold" data-price="9500"
+                    data-image="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=80"
+                            alt="ORA Sovereign Gold">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-sovereign-gold" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Luxury</span>
+                        <h3 class="product-card-name">ORA Sovereign Gold</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$9,500</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="product-card reveal" data-category="sport" data-product="ora-vortex-racing"
+                    data-name="ORA Vortex Racing" data-price="2650"
+                    data-image="https://images.unsplash.com/photo-1526045431048-f857369baa09?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?w=600&q=80"
+                            alt="ORA Vortex Racing">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-vortex-racing" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Sport</span>
+                        <h3 class="product-card-name">ORA Vortex Racing</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$2,650</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">ORA</a>
+                    <p>Crafting timeless luxury since 1987. Every watch tells a story of precision, passion, and
+                        perfection.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links">
+                        <a href="collection.html">Collection</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="#">FAQs</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Customer Care</h4>
+                    <div class="footer-links">
+                        <a href="#">Shipping & Returns</a>
+                        <a href="#">Warranty</a>
+                        <a href="#">Care Guide</a>
+                        <a href="#">Size Guide</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="color:var(--color-text-muted);font-size:.9rem;margin-bottom:14px">Join our mailing list
+                        for exclusive releases and offers.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ORA. All rights reserved. Crafted with precision.</p>
+            </div>
+        </div>
+        <!-- Back to Top -->
+        <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+        <!-- Chatbase Widget Embed -->
+        <script>
+            (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "ONikQLzAg3tBlIflc1rwI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+        </script>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

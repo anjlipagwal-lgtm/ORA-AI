@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover the ORA story — decades of Swiss-inspired craftsmanship, innovation, and timeless luxury.">
+    <title>About — ORA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">ORA</div>
+        <div class="loading-bar"><span></span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ORA</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="collection.html">Collection</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                <a href="#" class="nav-cart" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" style="display:none">0</span>
+                </a>
+            </div>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount">$0</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="hero-bg"
+            style="background-image:url('https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=1920&q=80')">
+        </div>
+        <div class="hero-content">
+            <p class="section-label" style="opacity:0;animation:fadeUp .8s .3s forwards;transform:translateY(30px)">Our
+                Legacy</p>
+            <h1 class="hero-tagline" style="font-size:clamp(2.2rem,6vw,4rem)">The Art of Time</h1>
+            <p class="hero-sub">Since 1987 — crafting moments that last forever</p>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="section">
+        <div class="container">
+            <div class="about-story">
+                <div class="about-story-img reveal">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=800&q=80" alt="ORA Workshop">
+                </div>
+                <div class="about-story-text reveal">
+                    <p class="section-label">Our Story</p>
+                    <h2>Born from a Passion for Perfection</h2>
+                    <p>ORA was founded in 1987 in the heart of Geneva, Switzerland, by master watchmaker Edouard
+                        Laurent. Driven by an uncompromising pursuit of excellence, he set out to create timepieces that
+                        would transcend trends and become heirlooms.</p>
+                    <p>Every ORA watch begins its journey as a sketch on paper, evolving through months of meticulous
+                        design and engineering. Our ateliers blend traditional Swiss watchmaking techniques with modern
+                        innovation — each component crafted, tested, and assembled by hand.</p>
+                    <p>Today, ORA stands as a symbol of quiet luxury — chosen by those who value substance over
+                        spectacle, and craftsmanship over compromise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counters -->
+    <section class="section" style="background:var(--color-bg-alt)">
+        <div class="container">
+            <div class="counters-grid">
+                <div class="counter-card reveal">
+                    <div class="counter-number" data-target="37" data-suffix="+">0</div>
+                    <div class="counter-label">Years of Craft</div>
+                </div>
+                <div class="counter-card reveal">
+                    <div class="counter-number" data-target="125000" data-suffix="+">0</div>
+                    <div class="counter-label">Happy Customers</div>
+                </div>
+                <div class="counter-card reveal">
+                    <div class="counter-number" data-target="48" data-suffix="">0</div>
+                    <div class="counter-label">Awards Won</div>
+                </div>
+                <div class="counter-card reveal">
+                    <div class="counter-number" data-target="65" data-suffix="+">0</div>
+                    <div class="counter-label">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section">
+        <div class="container text-center">
+            <p class="section-label reveal">What Drives Us</p>
+            <h2 class="section-title reveal">Mission & Vision</h2>
+            <p class="section-subtitle reveal">Two pillars that guide every decision, every design, every detail.</p>
+
+            <div class="mv-grid">
+                <div class="mv-card reveal">
+                    <h3><i class="fas fa-bullseye" style="margin-right:10px"></i>Our Mission</h3>
+                    <p>To create luxury timepieces that merge timeless artistry with innovative engineering — empowering
+                        individuals to wear a symbol of excellence on their wrist. We believe that true luxury is not
+                        about excess, but about mastery of craft.</p>
+                </div>
+                <div class="mv-card reveal">
+                    <h3><i class="fas fa-eye" style="margin-right:10px"></i>Our Vision</h3>
+                    <p>To become the world's most respected independent watchmaker — a brand synonymous with integrity,
+                        innovation, and the relentless pursuit of horological perfection. We envision a future where
+                        every ORA owner carries a piece of our legacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">ORA</a>
+                    <p>Crafting timeless luxury since 1987. Every watch tells a story of precision, passion, and
+                        perfection.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links">
+                        <a href="collection.html">Collection</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="#">FAQs</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Customer Care</h4>
+                    <div class="footer-links">
+                        <a href="#">Shipping & Returns</a>
+                        <a href="#">Warranty</a>
+                        <a href="#">Care Guide</a>
+                        <a href="#">Size Guide</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="color:var(--color-text-muted);font-size:.9rem;margin-bottom:14px">Join our mailing list
+                        for exclusive releases and offers.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ORA. All rights reserved. Crafted with precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Chatbase Widget Embed -->
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "ONikQLzAg3tBlIflc1rwI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

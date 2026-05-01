@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ORA Classic Gold — A timeless luxury wrist watch with Swiss movement and premium craftsmanship.">
+    <title>ORA Classic Gold — ORA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">ORA</div>
+        <div class="loading-bar"><span></span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">ORA</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="collection.html">Collection</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button class="dark-mode-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                <a href="#" class="nav-cart" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" style="display:none">0</span>
+                </a>
+            </div>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount">$0</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;justify-content:center">Checkout</button>
+        </div>
+    </aside>
+
+    <!-- Product Detail -->
+    <section class="section">
+        <div class="container">
+            <div class="product-detail">
+
+                <!-- Gallery -->
+                <div class="product-gallery reveal">
+                    <img class="product-main-img"
+                        src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80"
+                        alt="ORA Classic Gold" style="transition:opacity .3s">
+                    <div class="product-thumbs">
+                        <img class="product-thumb active"
+                            src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=200&q=80" alt="View 1">
+                        <img class="product-thumb"
+                            src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=200&q=80" alt="View 2">
+                        <img class="product-thumb"
+                            src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=200&q=80" alt="View 3">
+                        <img class="product-thumb"
+                            src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=200&q=80" alt="View 4">
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="product-info reveal" data-product="ora-classic-gold" data-name="ORA Classic Gold"
+                    data-price="2490"
+                    data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80">
+                    <span class="product-category">Men's Collection</span>
+                    <h1>ORA Classic Gold</h1>
+                    <div class="product-price">$2,490</div>
+                    <p class="product-desc">
+                        The ORA Classic Gold is a masterpiece of horology — combining a 42mm 18K gold-plated case with a
+                        hand-finished black dial. Powered by a Swiss automatic movement, this timepiece delivers
+                        uncompromising accuracy with undeniable elegance. The genuine Italian leather strap ensures
+                        all-day comfort, while the sapphire crystal protects against scratches.
+                    </p>
+
+                    <ul class="product-features">
+                        <li>Swiss automatic movement (ETA 2824-2)</li>
+                        <li>42mm 18K gold-plated stainless steel case</li>
+                        <li>Sapphire crystal with anti-reflective coating</li>
+                        <li>Genuine Italian leather strap</li>
+                        <li>100m water resistance</li>
+                        <li>Luminous hands and hour markers</li>
+                    </ul>
+
+                    <div class="quantity-selector">
+                        <button class="qty-minus">−</button>
+                        <input type="number" value="1" min="1" max="10" aria-label="Quantity">
+                        <button class="qty-plus">+</button>
+                    </div>
+
+                    <button class="btn btn-primary product-add-to-cart">
+                        <i class="fas fa-shopping-bag"></i> Add to Cart
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-section" style="background:var(--color-bg-alt)">
+        <div class="container text-center">
+            <p class="section-label reveal">You May Also Like</p>
+            <h2 class="section-title reveal">Related Timepieces</h2>
+            <div class="products-grid" style="margin-top:40px">
+
+                <div class="product-card reveal" data-product="ora-silver-chrono" data-name="ORA Silver Chrono"
+                    data-price="3150"
+                    data-image="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80"
+                            alt="ORA Silver Chrono">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-silver-chrono" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Men</span>
+                        <h3 class="product-card-name">ORA Silver Chrono</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$3,150</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="ora-midnight-onyx" data-name="ORA Midnight Onyx"
+                    data-price="5200"
+                    data-image="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80"
+                            alt="ORA Midnight Onyx">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-midnight-onyx" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Luxury</span>
+                        <h3 class="product-card-name">ORA Midnight Onyx</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$5,200</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="ora-sport-titan" data-name="ORA Sport Titan"
+                    data-price="1990" data-image="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80">
+                    <div class="product-card-img">
+                        <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80"
+                            alt="ORA Sport Titan">
+                        <div class="product-card-overlay">
+                            <a href="product.html?id=ora-sport-titan" class="btn btn-outline btn-sm">View Details</a>
+                        </div>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="product-card-category">Sport</span>
+                        <h3 class="product-card-name">ORA Sport Titan</h3>
+                        <div class="product-card-actions">
+                            <span class="product-card-price">$1,990</span>
+                            <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">ORA</a>
+                    <p>Crafting timeless luxury since 1987. Every watch tells a story of precision, passion, and
+                        perfection.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <div class="footer-links">
+                        <a href="collection.html">Collection</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="#">FAQs</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Customer Care</h4>
+                    <div class="footer-links">
+                        <a href="#">Shipping & Returns</a>
+                        <a href="#">Warranty</a>
+                        <a href="#">Care Guide</a>
+                        <a href="#">Size Guide</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="color:var(--color-text-muted);font-size:.9rem;margin-bottom:14px">Join our mailing list
+                        for exclusive releases and offers.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ORA. All rights reserved. Crafted with precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Chatbase Widget Embed -->
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "ONikQLzAg3tBlIflc1rwI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

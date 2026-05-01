@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ORA — Luxury wrist watches crafted with precision and elegance. Time Redefined.">
+  <title>ORA — Time Redefined</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<!-- CHATBOT CODE REFERENCE (Placed inside a comment so it doesn't break the website layout)
+// --- SERVER CODE ---
+const jwt = require('jsonwebtoken');
+
+const secret = process.env.CHATBOT_IDENTITY_SECRET; // Your chatbase secret key (should be stored as a secret not in the code)
+
+const user = await getSignedInUser(); // Get the current user signed in to your site
+
+const token = jwt.sign(
+    { 
+        user_id: user.id, // Your user's id
+        email: user.email, // User's email
+        stripe_accounts: user.stripe_accounts, // User's stripe accounts for stripe integration
+        // ... other custom attributes
+    }, 
+    secret, 
+    { expiresIn: '1h' }
+);
+
+// --- CLIENT CODE ---
+const token = await getUserToken(); // Get the token from your server
+window.chatbase('identify', { token }); // identify the user with Chatbase
+-->
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loading-logo">ORA</div>
+    <div class="loading-bar"><span></span></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">ORA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="dark-mode-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <a href="#" class="nav-cart" aria-label="Shopping cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" style="display:none">0</span>
+        </a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Cart Overlay & Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close">&times;</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-amount">$0</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"
+      style="background-image:url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1920&q=80')"></div>
+    <div class="hero-content">
+      <h1 class="hero-tagline">Time Redefined<span class="gold-dot">.</span></h1>
+      <p class="hero-sub">Precision craftsmanship meets timeless elegance</p>
+      <a href="collection.html" class="btn btn-primary">Explore Collection</a>
+    </div>
+    <div class="hero-scroll">
+      Scroll
+      <span></span>
+    </div>
+  </section>
+
+  <!-- Featured Watches -->
+  <section class="section" id="featured">
+    <div class="container text-center">
+      <p class="section-label reveal">Curated Selection</p>
+      <h2 class="section-title reveal">Featured Timepieces</h2>
+      <p class="section-subtitle reveal">Each ORA watch is a masterpiece — engineered for those who value precision and
+        style.</p>
+
+      <div class="products-grid">
+
+        <div class="product-card reveal" data-product="ora-classic-gold" data-name="ORA Classic Gold" data-price="2490"
+          data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80" alt="ORA Classic Gold">
+            <div class="product-card-overlay">
+              <a href="product.html?id=ora-classic-gold" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Men</span>
+            <h3 class="product-card-name">ORA Classic Gold</h3>
+            <div class="product-card-actions">
+              <span class="product-card-price">$2,490</span>
+              <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-product="ora-silver-chrono" data-name="ORA Silver Chrono"
+          data-price="3150" data-image="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80" alt="ORA Silver Chrono">
+            <div class="product-card-overlay">
+              <a href="product.html?id=ora-silver-chrono" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Men</span>
+            <h3 class="product-card-name">ORA Silver Chrono</h3>
+            <div class="product-card-actions">
+              <span class="product-card-price">$3,150</span>
+              <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-product="ora-rose-elegance" data-name="ORA Rose Elegance"
+          data-price="2850" data-image="https://images.unsplash.com/photo-1548169874-53e85f753f1e?w=600&q=80">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1548169874-53e85f753f1e?w=600&q=80" alt="ORA Rose Elegance">
+            <div class="product-card-overlay">
+              <a href="product.html?id=ora-rose-elegance" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Women</span>
+            <h3 class="product-card-name">ORA Rose Elegance</h3>
+            <div class="product-card-actions">
+              <span class="product-card-price">$2,850</span>
+              <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal" data-product="ora-sport-titan" data-name="ORA Sport Titan" data-price="1990"
+          data-image="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80">
+          <div class="product-card-img">
+            <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=600&q=80" alt="ORA Sport Titan">
+            <div class="product-card-overlay">
+              <a href="product.html?id=ora-sport-titan" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Sport</span>
+            <h3 class="product-card-name">ORA Sport Titan</h3>
+            <div class="product-card-actions">
+              <span class="product-card-price">$1,990</span>
+              <button class="btn btn-primary btn-sm" data-add-to-cart>Buy Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose ORA -->
+  <section class="section" style="background:var(--color-bg-alt)">
+    <div class="container text-center">
+      <p class="section-label reveal">The ORA Difference</p>
+      <h2 class="section-title reveal">Why Choose ORA</h2>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-gem"></i></div>
+          <h3>Premium Materials</h3>
+          <p>Sapphire crystal, 316L stainless steel, and genuine Italian leather — only the finest.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Swiss Movement</h3>
+          <p>Every ORA features a certified Swiss-made automatic movement for unmatched accuracy.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-water"></i></div>
+          <h3>100m Water Resistant</h3>
+          <p>Engineered to withstand the elements — rain, pool, or ocean.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Lifetime Warranty</h3>
+          <p>We stand behind every timepiece with a lifetime craftsmanship guarantee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container text-center">
+      <p class="section-label reveal">Client Stories</p>
+      <h2 class="section-title reveal">What Our Clients Say</h2>
+      <div class="testimonials-wrapper reveal">
+        <div class="testimonials-track">
+          <div class="testimonial-slide">
+            <p class="testimonial-text">The ORA Classic Gold is not just a watch — it's a statement. The craftsmanship
+              is on a level I've never experienced before.</p>
+            <div class="testimonial-author">Alexander M.</div>
+            <div class="testimonial-role">Entrepreneur, New York</div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-text">I gifted my wife the Rose Elegance and she hasn't stopped wearing it. The
+              attention to detail is breathtaking.</p>
+            <div class="testimonial-author">David R.</div>
+            <div class="testimonial-role">Architect, London</div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-text">As someone who collects watches, ORA stands out for its perfect balance between
+              modern design and timeless sophistication.</p>
+            <div class="testimonial-author">Sarah L.</div>
+            <div class="testimonial-role">Art Director, Paris</div>
+          </div>
+        </div>
+        <div class="testimonial-dots">
+          <button class="testimonial-dot active" aria-label="Slide 1"></button>
+          <button class="testimonial-dot" aria-label="Slide 2"></button>
+          <button class="testimonial-dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">ORA</a>
+          <p>Crafting timeless luxury since 1987. Every watch tells a story of precision, passion, and perfection.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="collection.html">Collection</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact</a>
+            <a href="#">FAQs</a>
+          </div>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <div class="footer-links">
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Warranty</a>
+            <a href="#">Care Guide</a>
+            <a href="#">Size Guide</a>
+          </div>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p style="color:var(--color-text-muted);font-size:.9rem;margin-bottom:14px">Join our mailing list for
+            exclusive releases and offers.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();">
+            <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ORA. All rights reserved. Crafted with precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Chatbase Widget Embed -->
+  <script>
+    (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "ONikQLzAg3tBlIflc1rwI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
